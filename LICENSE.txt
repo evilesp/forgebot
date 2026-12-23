@@ -1,0 +1,8 @@
+ForgeBot
+Copyright (c) 2026 the author of ForgeBot. All rights reserved.
+
+You may download, install and use ForgeBot free of charge, for private and commercial work.
+
+You may not redistribute, sell, modify or decompile it, except where the law gives you that right regardless of this text, or where the license of an included component allows it for that component (see THIRD_PARTY_LICENSES.txt).
+
+ForgeBot runs AI models that can make mistakes, change files and run commands. It is provided "as is", without warranty of any kind. To the extent the law allows, the author is not liable for damage resulting from its use.
