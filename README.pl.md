@@ -65,6 +65,14 @@ ForgeBot aktualizuje się sam z tej strony. Każda aktualizacja jest podpisana, 
 
 English, Deutsch, Español, Français, Polski, Português, 中文. Zmiana: `/language`. Tłumaczenia są nowe, więc poprawki są mile widziane w Issues.
 
+## Bot główny i bot komputera
+
+Jeden bot jest główny (na początku `forge`, zmienisz go przez `/main`). Pisz do niego: zrobi zadanie sam albo zleci je temu, kto lepiej pasuje.
+
+Na macOS jest też bot, który steruje programami i oknami. Inne boty zlecają mu to, co trzeba zrobić na ekranie, możesz też pisać do niego wprost. Czyta okna jako tekst i zwykle działa w tle, bez zabierania myszy. Przygotujesz go przez `/computer`: macOS wymaga, żeby pozwolić terminalowi na dostęp w sekcji Dostępność.
+
+Pyta przed pierwszym użyciem każdego programu i za każdym razem, zanim kliknie coś, co wysyła, kupuje, publikuje lub usuwa. To drugie rozpoznaje po napisie na przycisku, więc w ważnych programach patrz, co robi. Terminale, menedżery haseł, pola z hasłami i Ustawienia systemowe są dla niego zamknięte. Esc go zatrzymuje.
+
 ## Szukanie w internecie
 
 Boty mogą szukać w internecie i otwierać strony. Działa to od razu, bez klucza, w ramach darmowego limitu Exa. `/search` pozwala użyć własnego klucza Exa, Tavily albo Brave, własnego serwera SearXNG lub wyłączyć szukanie. Boty na subskrypcji korzystają z wyszukiwania swojego programu.

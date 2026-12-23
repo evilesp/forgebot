@@ -44,6 +44,14 @@ fix the failing tests              to the selected bot
 
 `/parallel` sets how many bots may work at the same time. `/settings` holds everything else, `/help all` lists every command. Your own commands are text files in `~/.forgebot/commands/`.
 
+## The main bot and the computer bot
+
+One bot is the main one (`forge` at first, `/main` changes it). Talk to it: it does the work itself or hands it to the teammate whose role fits.
+
+On macOS there is also a bot that controls apps and windows. The others ask it when something has to be done on the screen, and you can write to it directly. It reads windows as text and mostly works in the background, without taking your mouse. `/computer` sets it up: macOS wants you to allow your terminal under Accessibility.
+
+It asks before it uses an app for the first time, and each time before it clicks something that sends, buys, publishes or deletes. That second check goes by the words on the button, so watch what it does in important apps. Terminals, password managers, password fields and System Settings are closed to it. Esc stops it.
+
 ## Searching the web
 
 Bots can search the web and open pages. It works right away through Exa's free limit, without a key. `/search` switches to your own Exa, Tavily or Brave key, to your own SearXNG server, or turns search off. Subscription bots use the search of their own program.
