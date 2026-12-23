@@ -44,6 +44,10 @@ fix the failing tests              to the selected bot
 
 `/parallel` sets how many bots may work at the same time. `/settings` holds everything else, `/help all` lists every command. Your own commands are text files in `~/.forgebot/commands/`.
 
+## Searching the web
+
+Bots can search the web and open pages. It works right away through Exa's free limit, without a key. `/search` switches to your own Exa, Tavily or Brave key, to your own SearXNG server, or turns search off. Subscription bots use the search of their own program.
+
 ## You stay in control
 
 | Mode | Reading | Changing files | Commands |
@@ -67,7 +71,7 @@ English, Deutsch, Español, Français, Polski, Português, 中文. Change with `
 
 ## Privacy
 
-ForgeBot has no account, no telemetry and no server of its own. Your messages go only to the models you choose. The only other connection it makes by itself is the update check on GitHub. Settings, API keys and conversations stay in `~/.forgebot`.
+ForgeBot has no account, no telemetry and no server of its own. Your messages go only to the models you choose. When a bot searches the web, the search words go to the service set in `/search` (Exa by default), and outside `yolo` mode you are asked first. The only connection ForgeBot makes by itself is the update check on GitHub. Settings, API keys and conversations stay in `~/.forgebot`.
 
 ## Good to know
 

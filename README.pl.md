@@ -65,9 +65,13 @@ ForgeBot aktualizuje się sam z tej strony. Każda aktualizacja jest podpisana, 
 
 English, Deutsch, Español, Français, Polski, Português, 中文. Zmiana: `/language`. Tłumaczenia są nowe, więc poprawki są mile widziane w Issues.
 
+## Szukanie w internecie
+
+Boty mogą szukać w internecie i otwierać strony. Działa to od razu, bez klucza, w ramach darmowego limitu Exa. `/search` pozwala użyć własnego klucza Exa, Tavily albo Brave, własnego serwera SearXNG lub wyłączyć szukanie. Boty na subskrypcji korzystają z wyszukiwania swojego programu.
+
 ## Prywatność
 
-ForgeBot nie ma kont, telemetrii ani własnego serwera. Twoje wiadomości trafiają tylko do wybranych przez Ciebie modeli. Jedyne inne połączenie, które nawiązuje sam, to sprawdzanie aktualizacji na GitHubie. Ustawienia, klucze API i rozmowy zostają w `~/.forgebot`.
+ForgeBot nie ma kont, telemetrii ani własnego serwera. Twoje wiadomości trafiają tylko do wybranych przez Ciebie modeli. Gdy bot szuka w internecie, szukane słowa trafiają do usługi ustawionej w `/search` (domyślnie Exa), a poza trybem `yolo` najpierw dostajesz pytanie. Jedyne połączenie, które ForgeBot nawiązuje sam, to sprawdzanie aktualizacji na GitHubie. Ustawienia, klucze API i rozmowy zostają w `~/.forgebot`.
 
 ## Warto wiedzieć
 
