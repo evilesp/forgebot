@@ -53,6 +53,8 @@ napraw testy                       do wybranego bota
 | `edits` | tak | tak | pyta |
 | `yolo` | tak | tak | tak |
 
+Dodane i usunięte linie są zielone i czerwone. Długi kod i myślenie modelu zwijają się same, a Ctrl+O pokazuje w całości ostatni zwinięty fragment.
+
 Shift+Tab zmienia tryb, a `/undo` cofa zmianę w pliku. Tryb to zgoda na działanie, nie izolacja: zatwierdzona komenda może wszystko to, co Ty.
 
 ## Aktualizacje

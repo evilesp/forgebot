@@ -53,6 +53,8 @@ fix the failing tests              to the selected bot
 | `edits` | yes | yes | asks |
 | `yolo` | yes | yes | yes |
 
+New and removed lines are shown in green and red. Long code and the model's thinking collapse by themselves; Ctrl+O shows the last collapsed part in full.
+
 Shift+Tab switches modes and `/undo` takes back a file change. A mode is a permission, not a sandbox: a command you approve can do whatever you can do.
 
 ## Updates
