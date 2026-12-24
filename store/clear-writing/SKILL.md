@@ -1,20 +1,47 @@
 ---
 name: clear-writing
-description: Texts people like to read - e-mails, articles, descriptions, applications, posts, instructions. Also for improving a text the user gives you.
+description: E-mails, articles, descriptions, applications, posts - and improving a text of the user. Use before writing a text people read.
 ---
 # Clear writing
 
-1. Ask yourself: who reads it, what do they already know, what should they do or feel afterwards?
-2. The most important thing stands in the first sentence. No run-up.
-3. One thought for each paragraph. Prefer verbs to nouns, concrete to general, short words to long ones. Vary the length of sentences.
-4. Remove whatever says nothing: "in today's world", "it is worth noting", "not only … but also", three adjectives in a row, empty superlatives, a summary that repeats everything.
-5. No invented facts, numbers or experiences. Leave a clearly marked gap and tell the user.
-6. Write in the user's language as people really speak and write it, not as a translation from English: its own quotation marks, dates, idioms and forms of address.
+## Steps
+1. Note for yourself: who reads it, and what should they do or know afterwards?
+2. Put that in the first sentence.
+3. One thought for each paragraph. Short sentences mixed with medium ones.
+4. Cross out what says nothing, using the table.
+5. Read it as the receiver. Cut a tenth.
 
-**When improving a text:** keep the voice and the meaning of its author. Correct mistakes, tighten, put things in order. Then name the two or three most important changes, not every comma.
+## Cross out or replace
+| Instead of | Write |
+|---|---|
+| I hope this e-mail finds you well. | (nothing, start with the matter) |
+| I am writing to inform you that | (say the thing itself) |
+| In today's fast-paced world | (nothing) |
+| We are passionate about delivering | We make |
+| due to the fact that | because |
+| at this point in time | now |
+| Please do not hesitate to contact me | Questions? Write to me. |
 
-**E-mail:** the subject says what it is about; the request comes first with a date; one matter for each mail; a friendly but short end.
-**Instructions:** steps in order, one action for each step, what one sees after it, and what to do if it goes wrong.
-**Application or profile:** results with numbers the user has given, not qualities.
+## Example
+Before:
+> I am writing to you in order to kindly inquire whether it would potentially be possible to postpone our meeting, due to the fact that something has come up.
 
-Read it once as the person who receives it. Then cut a tenth.
+After:
+> Subject: Friday meeting - can we move it to Monday?
+>
+> Hello Kim,
+> can we move Friday's meeting to Monday at 10? I have a doctor's visit on Friday.
+> Could you tell me by Wednesday?
+> Sam
+
+## Mistakes
+- Inventing names, dates, prices or experience. Write `[date]` and say what is missing.
+- Changing the voice or meaning of the author when improving a text.
+- English habits in another language. Use its own greetings, quotation marks and date form.
+- Sending a mail. Show the draft; send only when the user says so.
+
+## Check
+- [ ] First sentence says what it is about
+- [ ] One clear request, with a date if one matters
+- [ ] No invented facts
+- [ ] For an improved text: name the two or three most important changes

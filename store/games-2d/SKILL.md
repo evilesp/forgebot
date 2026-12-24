@@ -1,29 +1,65 @@
 ---
 name: games-2d
-description: Small 2D games for the browser that feel good to play - arcade, platformer, puzzle, snake, cards. Canvas, sound, controls, balance.
+description: Small browser games - arcade, platformer, puzzle, snake. Canvas, controls, sound. Use when asked for a game.
 ---
-# Small games that feel good
+# Small games
 
-Agree on the smallest version that is already fun, build that, play it, then add.
+## Steps
+1. Choose the smallest version that is fun. One HTML file, one canvas, no picture or sound files.
+2. Start from the example. Change what moves, what scores and what ends the game.
+3. Add one thing at a time and try it: enemies, then effects, then sound.
+4. Open with check_page, press a key, look at the picture.
 
-## Skeleton
-- One HTML file, one canvas. Logic in fixed steps of 1/60 s with an accumulator, drawing in `requestAnimationFrame`; the time that is caught up is limited to 0.1 s.
-- States: title, playing, paused, over. Pausing when the window is left. Starting again with one key, at once.
-- Keys through a set of pressed `event.code` values, `preventDefault` for arrows and space. Also touch and mouse. Both WASD and arrows.
-- Canvas in real pixels: size × `devicePixelRatio`, scaled in the context.
+## Example: catch the falling dots (works when copied)
+```html
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Catch</title>
+<style>html,body{margin:0;height:100%;background:#14161f;overflow:hidden}canvas{width:100%;height:100%;touch-action:none}</style>
+<canvas id="c"></canvas>
+<script>
+const c = document.getElementById('c'), g = c.getContext('2d'), keys = new Set()
+let W, H, x = 0, dot, score, lives, last = 0
+function resize() {
+  W = innerWidth; H = innerHeight
+  c.width = W * devicePixelRatio; c.height = H * devicePixelRatio
+  g.setTransform(devicePixelRatio, 0, 0, devicePixelRatio, 0, 0)
+}
+const drop = () => ({ x: 20 + Math.random() * (W - 40), y: -10 })
+function start() { score = 0; lives = 3; x = W / 2; dot = drop() }
+function frame(now) {
+  const dt = Math.min((now - last) / 1000, 0.05); last = now
+  if (lives > 0) {
+    x += ((keys.has('ArrowRight') || keys.has('KeyD')) - (keys.has('ArrowLeft') || keys.has('KeyA'))) * 420 * dt
+    x = Math.max(40, Math.min(W - 40, x))
+    dot.y += (160 + score * 12) * dt
+    if (dot.y > H - 46 && dot.y < H - 20 && Math.abs(dot.x - x) < 50) { score++; dot = drop() }
+    if (dot.y > H) { lives--; dot = drop() }
+  }
+  g.clearRect(0, 0, W, H)
+  g.fillStyle = '#6fe0b0'; g.fillRect(x - 40, H - 36, 80, 14)
+  g.fillStyle = '#ffd166'; g.beginPath(); g.arc(dot.x, dot.y, 10, 0, 7); g.fill()
+  g.fillStyle = '#eee'; g.font = '18px system-ui'
+  g.fillText(`Score ${score}   Lives ${lives}`, 16, 28)
+  if (lives <= 0) g.fillText('Game over - press Space', 16, 56)
+  requestAnimationFrame(frame)
+}
+addEventListener('keydown', e => { if (/Arrow|Space/.test(e.code)) e.preventDefault(); keys.add(e.code); if (e.code === 'Space' && lives <= 0) start() })
+addEventListener('keyup', e => keys.delete(e.code))
+addEventListener('blur', () => keys.clear())
+c.addEventListener('pointermove', e => (x = e.clientX))
+c.addEventListener('pointerdown', () => lives <= 0 && start())
+addEventListener('resize', resize)
+resize(); start(); requestAnimationFrame(frame)
+</script>
+```
 
-## Feel
-- Jumping: hold for higher, 80 ms of grace after leaving an edge, 100 ms of memory for a jump pressed too early, gravity stronger on the way down.
-- Speed up quickly (about 0.1 s), stop even faster.
-- An answer to everything: a flash of 60 ms, 6 to 12 particles, a squeeze and stretch of the figure, a very short shake of the picture for heavy hits. Make shaking and flashing optional.
-- Sounds from WebAudio without files: short tones with a falling pitch, a little noise for hits. Start the audio with the first key. M turns it off.
-- Hit areas of the player slightly smaller than the picture, of rewards slightly larger.
-
-## Balance
-The first 30 seconds teach one thing at a time without text. It gets harder in waves with short rests, not in a straight line. The player must understand why they lost. Keep the best score in localStorage.
-
-## Look
-Three to five colors, one style, large clear shapes. The player's figure has the strongest contrast.
+## Mistakes
+| Mistake | Right way |
+|---|---|
+| Speed per frame (`x += 5`) | Speed per second times `dt` |
+| Moving inside `keydown` | Keep a set of pressed keys, move in the loop |
+| `localStorage` without `try` | Wrap it: a preview may forbid it |
+| A 3D game without import map or lights | Load the skill 3d-scenes |
 
 ## Check
-Open it with check_page, start it with a key, let it run for some seconds and look at the picture. Test: losing, starting again, pausing, both edges of the field, two keys at once. No messages in the console.
+- [ ] Start, lose and restart work; nothing leaves the screen
+- [ ] No console errors, no missing files

@@ -1,6 +1,703 @@
 {
  "items": [
   {
+   "id": "svg-icons",
+   "kind": "skill",
+   "name": {
+    "en": "Icons and logos",
+    "pl": "Ikony i logo",
+    "de": "Symbole und Logos",
+    "es": "Iconos y logos",
+    "fr": "Icônes et logos",
+    "pt": "Ícones e logótipos",
+    "zh": "图标与标志"
+   },
+   "description": {
+    "en": "Clean vector icons in one style, checked at small sizes.",
+    "pl": "Czyste ikony wektorowe w jednym stylu, sprawdzone w małych rozmiarach.",
+    "de": "Saubere Vektorsymbole in einem Stil, in kleinen Größen geprüft.",
+    "es": "Iconos vectoriales limpios con un mismo estilo, revisados en tamaños pequeños.",
+    "fr": "Des icônes vectorielles nettes dans un même style, vérifiées en petite taille.",
+    "pt": "Ícones vetoriais limpos num só estilo, verificados em tamanhos pequenos.",
+    "zh": "风格统一的矢量图标，并在小尺寸下检查。"
+   },
+   "category": {
+    "en": "Design",
+    "pl": "Projektowanie",
+    "de": "Gestaltung",
+    "es": "Diseño",
+    "fr": "Création",
+    "pt": "Design",
+    "zh": "设计"
+   },
+   "icon": "shapes",
+   "color": "#e58bb0",
+   "version": "1.0",
+   "files": [
+    {
+     "path": "SKILL.md",
+     "sha256": "f104b8fb4712b98ab1fc9161d185e59e01959ae21e03003022bf8bc99643085b",
+     "size": 2156
+    }
+   ]
+  },
+  {
+   "id": "animations",
+   "kind": "skill",
+   "name": {
+    "en": "Animations",
+    "pl": "Animacje",
+    "de": "Animationen",
+    "es": "Animaciones",
+    "fr": "Animations",
+    "pt": "Animações",
+    "zh": "动画"
+   },
+   "description": {
+    "en": "Smooth motion on pages that does not slow them down and respects people who prefer calm.",
+    "pl": "Płynny ruch na stronach, który ich nie spowalnia i szanuje osoby wolące spokój.",
+    "de": "Fließende Bewegung auf Seiten, die sie nicht bremst und Ruhe respektiert.",
+    "es": "Movimiento fluido que no ralentiza la página y respeta a quien prefiere calma.",
+    "fr": "Des mouvements fluides qui ne ralentissent pas la page et respectent le calme.",
+    "pt": "Movimento fluido que não atrasa a página e respeita quem prefere calma.",
+    "zh": "流畅且不拖慢页面的动效，并尊重减少动态的设置。"
+   },
+   "category": {
+    "en": "Design",
+    "pl": "Projektowanie",
+    "de": "Gestaltung",
+    "es": "Diseño",
+    "fr": "Création",
+    "pt": "Design",
+    "zh": "设计"
+   },
+   "icon": "sparkles",
+   "color": "#b08bea",
+   "version": "1.0",
+   "files": [
+    {
+     "path": "SKILL.md",
+     "sha256": "189774cc8f3cac0bd74eaaed40eb3145a4ebfa3d98a3c6c9cf896a65e2d02314",
+     "size": 2004
+    }
+   ]
+  },
+  {
+   "id": "accessibility",
+   "kind": "skill",
+   "name": {
+    "en": "Accessibility",
+    "pl": "Dostępność",
+    "de": "Barrierefreiheit",
+    "es": "Accesibilidad",
+    "fr": "Accessibilité",
+    "pt": "Acessibilidade",
+    "zh": "无障碍"
+   },
+   "description": {
+    "en": "Pages that work with the keyboard, a screen reader and weak eyesight.",
+    "pl": "Strony, które działają z klawiaturą, czytnikiem ekranu i przy słabym wzroku.",
+    "de": "Seiten, die mit Tastatur, Vorleseprogramm und schwachen Augen funktionieren.",
+    "es": "Páginas que funcionan con teclado, lector de pantalla y poca vista.",
+    "fr": "Des pages utilisables au clavier, avec un lecteur d’écran et une vue faible.",
+    "pt": "Páginas que funcionam com teclado, leitor de ecrã e pouca visão.",
+    "zh": "支持键盘、读屏软件和低视力用户的网页。"
+   },
+   "category": {
+    "en": "Design",
+    "pl": "Projektowanie",
+    "de": "Gestaltung",
+    "es": "Diseño",
+    "fr": "Création",
+    "pt": "Design",
+    "zh": "设计"
+   },
+   "icon": "person-arms-spread",
+   "color": "#5aa9e6",
+   "version": "1.0",
+   "files": [
+    {
+     "path": "SKILL.md",
+     "sha256": "faa1758fbface7b74c5a92deaaec49f1d20e7f23c96e005e77a55f8fa539a774",
+     "size": 1992
+    }
+   ]
+  },
+  {
+   "id": "diagrams",
+   "kind": "skill",
+   "name": {
+    "en": "Diagrams",
+    "pl": "Schematy",
+    "de": "Schaubilder",
+    "es": "Diagramas",
+    "fr": "Schémas",
+    "pt": "Diagramas",
+    "zh": "示意图"
+   },
+   "description": {
+    "en": "Processes, structures and timelines as drawings that can be read at a glance.",
+    "pl": "Procesy, budowa i oś czasu jako rysunki czytelne od pierwszego spojrzenia.",
+    "de": "Abläufe, Aufbau und Zeitachsen als Zeichnungen, die man sofort versteht.",
+    "es": "Procesos, estructuras y líneas de tiempo en dibujos que se leen de un vistazo.",
+    "fr": "Processus, structures et chronologies en dessins lisibles d’un coup d’œil.",
+    "pt": "Processos, estruturas e cronologias em desenhos que se leem num instante.",
+    "zh": "把流程、结构和时间线画成一目了然的图。"
+   },
+   "category": {
+    "en": "Design",
+    "pl": "Projektowanie",
+    "de": "Gestaltung",
+    "es": "Diseño",
+    "fr": "Création",
+    "pt": "Design",
+    "zh": "设计"
+   },
+   "icon": "workflow",
+   "color": "#59b8a8",
+   "version": "1.0",
+   "files": [
+    {
+     "path": "SKILL.md",
+     "sha256": "c9b9961f3ab699e44dcc7549cd2e88fc9e932cbab4bca823c22c66824f585d60",
+     "size": 2173
+    }
+   ]
+  },
+  {
+   "id": "testing",
+   "kind": "skill",
+   "name": {
+    "en": "Tests",
+    "pl": "Testy",
+    "de": "Tests",
+    "es": "Pruebas",
+    "fr": "Tests",
+    "pt": "Testes",
+    "zh": "测试"
+   },
+   "description": {
+    "en": "Tests that find real mistakes, and that fail when the code is wrong.",
+    "pl": "Testy, które znajdują prawdziwe błędy i nie przechodzą, gdy kod jest zły.",
+    "de": "Tests, die echte Fehler finden und bei falschem Code scheitern.",
+    "es": "Pruebas que encuentran errores reales y fallan cuando el código está mal.",
+    "fr": "Des tests qui trouvent de vraies erreurs et échouent quand le code est faux.",
+    "pt": "Testes que encontram erros reais e falham quando o código está errado.",
+    "zh": "能发现真正错误的测试，代码有误时就会失败。"
+   },
+   "category": {
+    "en": "Programming",
+    "pl": "Programowanie",
+    "de": "Programmieren",
+    "es": "Programación",
+    "fr": "Programmation",
+    "pt": "Programação",
+    "zh": "编程"
+   },
+   "icon": "flask-conical",
+   "color": "#7cbf6b",
+   "version": "1.0",
+   "files": [
+    {
+     "path": "SKILL.md",
+     "sha256": "a61221cd49636b677727556743599fc3537268b1bd466d7daf30da9a3b611505",
+     "size": 1972
+    }
+   ]
+  },
+  {
+   "id": "git-work",
+   "kind": "skill",
+   "name": {
+    "en": "Working with Git",
+    "pl": "Praca z Gitem",
+    "de": "Arbeiten mit Git",
+    "es": "Trabajar con Git",
+    "fr": "Travailler avec Git",
+    "pt": "Trabalhar com Git",
+    "zh": "使用 Git"
+   },
+   "description": {
+    "en": "Clear commits, branches and conflicts, without losing anyone’s work.",
+    "pl": "Czytelne commity, gałęzie i konflikty, bez utraty czyjejkolwiek pracy.",
+    "de": "Klare Commits, Zweige und Konflikte, ohne Arbeit zu verlieren.",
+    "es": "Commits, ramas y conflictos claros, sin perder el trabajo de nadie.",
+    "fr": "Commits, branches et conflits clairs, sans perdre le travail de personne.",
+    "pt": "Commits, ramos e conflitos claros, sem perder o trabalho de ninguém.",
+    "zh": "清晰的提交、分支与冲突处理，不丢失任何人的工作。"
+   },
+   "category": {
+    "en": "Programming",
+    "pl": "Programowanie",
+    "de": "Programmieren",
+    "es": "Programación",
+    "fr": "Programmation",
+    "pt": "Programação",
+    "zh": "编程"
+   },
+   "icon": "git-branch",
+   "color": "#f08a5d",
+   "version": "1.0",
+   "files": [
+    {
+     "path": "SKILL.md",
+     "sha256": "c7ec18eece3757e734a3b7b93e1caca8ce0d6cf51e661d1d2d655f41248fd29e",
+     "size": 1850
+    }
+   ]
+  },
+  {
+   "id": "python-scripts",
+   "kind": "skill",
+   "name": {
+    "en": "Python scripts",
+    "pl": "Skrypty w Pythonie",
+    "de": "Python-Skripte",
+    "es": "Scripts de Python",
+    "fr": "Scripts Python",
+    "pt": "Scripts em Python",
+    "zh": "Python 脚本"
+   },
+   "description": {
+    "en": "Small tools for files and data that check their input and explain mistakes.",
+    "pl": "Małe narzędzia do plików i danych, które sprawdzają wejście i wyjaśniają błędy.",
+    "de": "Kleine Werkzeuge für Dateien und Daten, die Eingaben prüfen und Fehler erklären.",
+    "es": "Pequeñas herramientas para archivos y datos que revisan la entrada y explican los errores.",
+    "fr": "De petits outils pour fichiers et données qui vérifient et expliquent les erreurs.",
+    "pt": "Pequenas ferramentas para ficheiros e dados que verificam e explicam os erros.",
+    "zh": "处理文件和数据的小工具，会检查输入并解释错误。"
+   },
+   "category": {
+    "en": "Programming",
+    "pl": "Programowanie",
+    "de": "Programmieren",
+    "es": "Programación",
+    "fr": "Programmation",
+    "pt": "Programação",
+    "zh": "编程"
+   },
+   "icon": "file-code",
+   "color": "#5b8fd6",
+   "version": "1.0",
+   "files": [
+    {
+     "path": "SKILL.md",
+     "sha256": "723b12fdd1ba455fc237a6817c2875fe4048e32dc6b2b30e2192750b59b55c3e",
+     "size": 2014
+    }
+   ]
+  },
+  {
+   "id": "node-apis",
+   "kind": "skill",
+   "name": {
+    "en": "Servers in Node.js",
+    "pl": "Serwery w Node.js",
+    "de": "Server in Node.js",
+    "es": "Servidores en Node.js",
+    "fr": "Serveurs en Node.js",
+    "pt": "Servidores em Node.js",
+    "zh": "Node.js 服务"
+   },
+   "description": {
+    "en": "Small web services that check what they receive and answer clearly.",
+    "pl": "Małe usługi sieciowe, które sprawdzają, co dostają, i jasno odpowiadają.",
+    "de": "Kleine Webdienste, die Eingaben prüfen und klar antworten.",
+    "es": "Pequeños servicios web que revisan lo que reciben y responden con claridad.",
+    "fr": "De petits services web qui vérifient ce qu’ils reçoivent et répondent clairement.",
+    "pt": "Pequenos serviços web que verificam o que recebem e respondem com clareza.",
+    "zh": "小型网络服务，会校验输入并给出清晰响应。"
+   },
+   "category": {
+    "en": "Programming",
+    "pl": "Programowanie",
+    "de": "Programmieren",
+    "es": "Programación",
+    "fr": "Programmation",
+    "pt": "Programação",
+    "zh": "编程"
+   },
+   "icon": "server",
+   "color": "#5cb87a",
+   "version": "1.0",
+   "files": [
+    {
+     "path": "SKILL.md",
+     "sha256": "4a128bc3cb4b66a90d47a25999f07f838e4c6ff994b7f8daf59570b2fc38b233",
+     "size": 2195
+    }
+   ]
+  },
+  {
+   "id": "sql-databases",
+   "kind": "skill",
+   "name": {
+    "en": "Databases",
+    "pl": "Bazy danych",
+    "de": "Datenbanken",
+    "es": "Bases de datos",
+    "fr": "Bases de données",
+    "pt": "Bases de dados",
+    "zh": "数据库"
+   },
+   "description": {
+    "en": "Tables and questions in SQL that are correct, quick and safe.",
+    "pl": "Tabele i zapytania SQL: poprawne, szybkie i bezpieczne.",
+    "de": "Tabellen und Abfragen in SQL: richtig, schnell und sicher.",
+    "es": "Tablas y consultas SQL correctas, rápidas y seguras.",
+    "fr": "Tables et requêtes SQL justes, rapides et sûres.",
+    "pt": "Tabelas e consultas SQL corretas, rápidas e seguras.",
+    "zh": "正确、快速、安全的 SQL 表和查询。"
+   },
+   "category": {
+    "en": "Programming",
+    "pl": "Programowanie",
+    "de": "Programmieren",
+    "es": "Programación",
+    "fr": "Programmation",
+    "pt": "Programação",
+    "zh": "编程"
+   },
+   "icon": "database",
+   "color": "#6c8fe0",
+   "version": "1.0",
+   "files": [
+    {
+     "path": "SKILL.md",
+     "sha256": "772ef2bf04069d8d26f99ce969ce81969491de71a1512d5f2886ff19d904f6bf",
+     "size": 1874
+    }
+   ]
+  },
+  {
+   "id": "spreadsheets",
+   "kind": "skill",
+   "name": {
+    "en": "Tables and data",
+    "pl": "Tabele i dane",
+    "de": "Tabellen und Daten",
+    "es": "Tablas y datos",
+    "fr": "Tableaux et données",
+    "pt": "Tabelas e dados",
+    "zh": "表格与数据"
+   },
+   "description": {
+    "en": "Cleans and sums up CSV files and explains spreadsheet formulas.",
+    "pl": "Porządkuje i podsumowuje pliki CSV, objaśnia formuły arkuszy.",
+    "de": "Räumt CSV-Dateien auf, fasst sie zusammen und erklärt Formeln.",
+    "es": "Ordena y resume archivos CSV y explica fórmulas.",
+    "fr": "Nettoie et résume les fichiers CSV et explique les formules.",
+    "pt": "Organiza e resume ficheiros CSV e explica fórmulas.",
+    "zh": "整理并汇总 CSV 文件，讲解表格公式。"
+   },
+   "category": {
+    "en": "Writing and knowledge",
+    "pl": "Teksty i wiedza",
+    "de": "Texte und Wissen",
+    "es": "Textos y saber",
+    "fr": "Textes et savoir",
+    "pt": "Textos e saber",
+    "zh": "写作与知识"
+   },
+   "icon": "table-2",
+   "color": "#4fae7a",
+   "version": "1.0",
+   "files": [
+    {
+     "path": "SKILL.md",
+     "sha256": "966d0199cdc78d11257db12f2d2d5d2f916d5e901bdc3cd4cd9999b19955717d",
+     "size": 1923
+    }
+   ]
+  },
+  {
+   "id": "books",
+   "kind": "plugin",
+   "name": {
+    "en": "Books",
+    "pl": "Książki",
+    "de": "Bücher",
+    "es": "Libros",
+    "fr": "Livres",
+    "pt": "Livros",
+    "zh": "图书"
+   },
+   "description": {
+    "en": "Finds books by title, author or ISBN. Asks openlibrary.org, no key needed.",
+    "pl": "Szuka książek po tytule, autorze lub numerze ISBN. Pyta openlibrary.org, bez klucza.",
+    "de": "Findet Bücher nach Titel, Autor oder ISBN. Fragt openlibrary.org, ohne Schlüssel.",
+    "es": "Busca libros por título, autor o ISBN. Pregunta a openlibrary.org, sin clave.",
+    "fr": "Trouve des livres par titre, auteur ou ISBN. Interroge openlibrary.org, sans clé.",
+    "pt": "Procura livros por título, autor ou ISBN. Pergunta a openlibrary.org, sem chave.",
+    "zh": "按书名、作者或 ISBN 找书，使用 openlibrary.org，无需密钥。"
+   },
+   "category": {
+    "en": "Data from the internet",
+    "pl": "Dane z internetu",
+    "de": "Daten aus dem Internet",
+    "es": "Datos de internet",
+    "fr": "Données d’Internet",
+    "pt": "Dados da internet",
+    "zh": "网络数据"
+   },
+   "icon": "library",
+   "color": "#c79a6b",
+   "version": "1.0",
+   "files": [
+    {
+     "path": "plugin.mjs",
+     "sha256": "69038dcd04f3fa52ae16e94d6dc8db3844062884723a260f77b9e10cd5d645bf",
+     "size": 3431
+    }
+   ]
+  },
+  {
+   "id": "dictionary",
+   "kind": "plugin",
+   "name": {
+    "en": "Dictionary",
+    "pl": "Słownik",
+    "de": "Wörterbuch",
+    "es": "Diccionario",
+    "fr": "Dictionnaire",
+    "pt": "Dicionário",
+    "zh": "词典"
+   },
+   "description": {
+    "en": "Meanings of words in many languages, explained in English. Asks Wiktionary.",
+    "pl": "Znaczenia słów z wielu języków, objaśnione po angielsku. Pyta Wikisłownik.",
+    "de": "Bedeutungen von Wörtern vieler Sprachen, auf Englisch erklärt. Fragt Wiktionary.",
+    "es": "Significados de palabras de muchos idiomas, explicados en inglés. Pregunta a Wiktionary.",
+    "fr": "Sens des mots de nombreuses langues, expliqués en anglais. Interroge Wiktionary.",
+    "pt": "Significados de palavras de muitas línguas, explicados em inglês. Pergunta ao Wiktionary.",
+    "zh": "多种语言的词义，用英语解释，来自维基词典。"
+   },
+   "category": {
+    "en": "Data from the internet",
+    "pl": "Dane z internetu",
+    "de": "Daten aus dem Internet",
+    "es": "Datos de internet",
+    "fr": "Données d’Internet",
+    "pt": "Dados da internet",
+    "zh": "网络数据"
+   },
+   "icon": "book-a",
+   "color": "#8f9be8",
+   "version": "1.0",
+   "files": [
+    {
+     "path": "plugin.mjs",
+     "sha256": "616c05d7961fbc27f91efa408efdfbbb155be480a26ca4dabb277df249fd250a",
+     "size": 2994
+    }
+   ]
+  },
+  {
+   "id": "holidays",
+   "kind": "plugin",
+   "name": {
+    "en": "Public holidays",
+    "pl": "Święta i dni wolne",
+    "de": "Feiertage",
+    "es": "Días festivos",
+    "fr": "Jours fériés",
+    "pt": "Feriados",
+    "zh": "公共假期"
+   },
+   "description": {
+    "en": "Holidays of a country in any year. Asks date.nager.at, no key needed.",
+    "pl": "Święta w wybranym kraju i roku. Pyta date.nager.at, bez klucza.",
+    "de": "Feiertage eines Landes in jedem Jahr. Fragt date.nager.at, ohne Schlüssel.",
+    "es": "Festivos de un país en cualquier año. Pregunta a date.nager.at, sin clave.",
+    "fr": "Jours fériés d’un pays, pour toute année. Interroge date.nager.at, sans clé.",
+    "pt": "Feriados de um país em qualquer ano. Pergunta a date.nager.at, sem chave.",
+    "zh": "任意年份各国假期，使用 date.nager.at，无需密钥。"
+   },
+   "category": {
+    "en": "Data from the internet",
+    "pl": "Dane z internetu",
+    "de": "Daten aus dem Internet",
+    "es": "Datos de internet",
+    "fr": "Données d’Internet",
+    "pt": "Dados da internet",
+    "zh": "网络数据"
+   },
+   "icon": "party-popper",
+   "color": "#ef8f6b",
+   "version": "1.0",
+   "files": [
+    {
+     "path": "plugin.mjs",
+     "sha256": "a7fa02bbd33733a4429c261e74f3254f08798a90a67b90c9080ec3637de449ab",
+     "size": 2766
+    }
+   ]
+  },
+  {
+   "id": "github",
+   "kind": "plugin",
+   "name": {
+    "en": "GitHub projects",
+    "pl": "Projekty z GitHuba",
+    "de": "GitHub-Projekte",
+    "es": "Proyectos de GitHub",
+    "fr": "Projets GitHub",
+    "pt": "Projetos do GitHub",
+    "zh": "GitHub 项目"
+   },
+   "description": {
+    "en": "About any public project: description, licence, newest releases. No sign-in.",
+    "pl": "O każdym publicznym projekcie: opis, licencja, najnowsze wydania. Bez logowania.",
+    "de": "Zu jedem öffentlichen Projekt: Beschreibung, Lizenz, neue Versionen. Ohne Anmeldung.",
+    "es": "De cualquier proyecto público: descripción, licencia, últimas versiones. Sin iniciar sesión.",
+    "fr": "Sur tout projet public : description, licence, dernières versions. Sans connexion.",
+    "pt": "Sobre qualquer projeto público: descrição, licença, últimas versões. Sem iniciar sessão.",
+    "zh": "任何公开项目的简介、许可和最新版本，无需登录。"
+   },
+   "category": {
+    "en": "Data from the internet",
+    "pl": "Dane z internetu",
+    "de": "Daten aus dem Internet",
+    "es": "Datos de internet",
+    "fr": "Données d’Internet",
+    "pt": "Dados da internet",
+    "zh": "网络数据"
+   },
+   "icon": "folder-git-2",
+   "color": "#8a93a3",
+   "version": "1.0",
+   "files": [
+    {
+     "path": "plugin.mjs",
+     "sha256": "b9399cecb91402566f84a89804f20d6da9973524c13010ef280e535688ee13d3",
+     "size": 3063
+    }
+   ]
+  },
+  {
+   "id": "units",
+   "kind": "plugin",
+   "name": {
+    "en": "Units and time zones",
+    "pl": "Jednostki i strefy czasowe",
+    "de": "Einheiten und Zeitzonen",
+    "es": "Unidades y husos horarios",
+    "fr": "Unités et fuseaux horaires",
+    "pt": "Unidades e fusos horários",
+    "zh": "单位与时区"
+   },
+   "description": {
+    "en": "Exact conversions and the time in any city. Works without internet.",
+    "pl": "Dokładne przeliczanie i godzina w każdym mieście. Działa bez internetu.",
+    "de": "Genaue Umrechnung und die Uhrzeit in jeder Stadt. Ohne Internet.",
+    "es": "Conversiones exactas y la hora en cualquier ciudad. Sin internet.",
+    "fr": "Conversions exactes et l’heure de toute ville. Sans internet.",
+    "pt": "Conversões exatas e a hora em qualquer cidade. Sem internet.",
+    "zh": "精确换算和各城市时间，无需联网。"
+   },
+   "category": {
+    "en": "Small tools",
+    "pl": "Małe narzędzia",
+    "de": "Kleine Werkzeuge",
+    "es": "Pequeñas herramientas",
+    "fr": "Petits outils",
+    "pt": "Pequenas ferramentas",
+    "zh": "小工具"
+   },
+   "icon": "ruler",
+   "color": "#e3b04f",
+   "version": "1.0",
+   "files": [
+    {
+     "path": "plugin.mjs",
+     "sha256": "290f6d4f3104a03fed120fc30deab8d8443dcf8dd159d55d6f99eebd9a46f24a",
+     "size": 7717
+    }
+   ]
+  },
+  {
+   "id": "generator",
+   "kind": "plugin",
+   "name": {
+    "en": "Passwords and ids",
+    "pl": "Hasła i identyfikatory",
+    "de": "Passwörter und Kennungen",
+    "es": "Contraseñas e identificadores",
+    "fr": "Mots de passe et identifiants",
+    "pt": "Palavras-passe e identificadores",
+    "zh": "密码与标识符"
+   },
+   "description": {
+    "en": "Truly random, made on this computer and sent nowhere.",
+    "pl": "Naprawdę losowe, tworzone na tym komputerze i nigdzie niewysyłane.",
+    "de": "Wirklich zufällig, auf diesem Computer gemacht und nirgendwohin gesendet.",
+    "es": "Realmente aleatorias, creadas en este ordenador y sin enviarse.",
+    "fr": "Vraiment aléatoires, créés sur cet ordinateur et envoyés nulle part.",
+    "pt": "Realmente aleatórias, criadas neste computador e sem envio.",
+    "zh": "在本机生成的真正随机内容，不会发送到任何地方。"
+   },
+   "category": {
+    "en": "Small tools",
+    "pl": "Małe narzędzia",
+    "de": "Kleine Werkzeuge",
+    "es": "Pequeñas herramientas",
+    "fr": "Petits outils",
+    "pt": "Pequenas ferramentas",
+    "zh": "小工具"
+   },
+   "icon": "key-round",
+   "color": "#6fb7c9",
+   "version": "1.0",
+   "files": [
+    {
+     "path": "plugin.mjs",
+     "sha256": "77294fee5b174546ae0074f036b0c5764adbce84f55eff05c552ad6635f3c735",
+     "size": 2553
+    }
+   ]
+  },
+  {
+   "id": "qr-code",
+   "kind": "plugin",
+   "name": {
+    "en": "QR codes",
+    "pl": "Kody QR",
+    "de": "QR-Codes",
+    "es": "Códigos QR",
+    "fr": "Codes QR",
+    "pt": "Códigos QR",
+    "zh": "二维码"
+   },
+   "description": {
+    "en": "Turns a link or text into a QR picture. Works without internet.",
+    "pl": "Zamienia adres lub tekst w obrazek z kodem QR. Działa bez internetu.",
+    "de": "Macht aus Link oder Text ein QR-Bild. Ohne Internet.",
+    "es": "Convierte un enlace o texto en una imagen QR. Sin internet.",
+    "fr": "Transforme un lien ou un texte en image QR. Sans internet.",
+    "pt": "Transforma um link ou texto numa imagem QR. Sem internet.",
+    "zh": "把链接或文本变成二维码图片，无需联网。"
+   },
+   "category": {
+    "en": "Small tools",
+    "pl": "Małe narzędzia",
+    "de": "Kleine Werkzeuge",
+    "es": "Pequeñas herramientas",
+    "fr": "Petits outils",
+    "pt": "Pequenas ferramentas",
+    "zh": "小工具"
+   },
+   "icon": "qr-code",
+   "color": "#7a8290",
+   "version": "1.0",
+   "files": [
+    {
+     "path": "plugin.mjs",
+     "sha256": "53b62008c3e870878a93cabaa0f9872afeca28185f90e0c4e94bed8c7b5e2b4f",
+     "size": 9010
+    }
+   ]
+  },
+  {
    "id": "3d-design",
    "kind": "skill",
    "name": {
@@ -32,12 +729,12 @@
    },
    "icon": "box",
    "color": "#ef7d6d",
-   "version": "1.0",
+   "version": "1.1",
    "files": [
     {
      "path": "SKILL.md",
-     "sha256": "3a4c5753c8201342be9e57cbe187a152035cddd4d01ee05d8484464933fe557a",
-     "size": 3305
+     "sha256": "fa28ad8a13cf8be0f3e91c3e97f70c980c0750ef810feede85a6ff49e70a2036",
+     "size": 2008
     }
    ]
   },
@@ -73,12 +770,12 @@
    },
    "icon": "orbit",
    "color": "#a98be8",
-   "version": "1.0",
+   "version": "1.1",
    "files": [
     {
      "path": "SKILL.md",
-     "sha256": "1282f19043352fa2158029bd455ec4e8ce59fd157c5bf1f8af26c67cfc602885",
-     "size": 2140
+     "sha256": "040ce1816ffda3f6fa131f678c1b843fcf55b71835e8fa0ab2154a8a521c17e0",
+     "size": 2914
     }
    ]
   },
@@ -114,12 +811,12 @@
    },
    "icon": "layout-template",
    "color": "#f2a271",
-   "version": "1.0",
+   "version": "1.1",
    "files": [
     {
      "path": "SKILL.md",
-     "sha256": "d3c3cd5c48bf060c099a8142690673aced8ce506e6cbaa714a2917e38a94c4a3",
-     "size": 2669
+     "sha256": "d07c8e0d51212a83ec8fd7daab303f1fc9895ee044daf1cfe8db757a03d8e253",
+     "size": 2635
     }
    ]
   },
@@ -155,12 +852,12 @@
    },
    "icon": "presentation",
    "color": "#efc94f",
-   "version": "1.0",
+   "version": "1.1",
    "files": [
     {
      "path": "SKILL.md",
-     "sha256": "db870ffc64625847baf9a1f38d402159f28a794a1b393206989e335901a97b96",
-     "size": 1764
+     "sha256": "1a5942f6bff5578ea689fe1ab829597780a955d32f12812a5086f0ddcce36602",
+     "size": 2592
     }
    ]
   },
@@ -196,12 +893,12 @@
    },
    "icon": "chart-column",
    "color": "#4cc3b5",
-   "version": "1.0",
+   "version": "1.1",
    "files": [
     {
      "path": "SKILL.md",
-     "sha256": "8ac5cad84be0343a05c6647a27036d2eb310ef2a547b762de2278985d22be2a7",
-     "size": 1805
+     "sha256": "ae56c9d3818096da952842f3a56ff77751015ba3d96d8c0b99389135e6cb42d9",
+     "size": 2379
     }
    ]
   },
@@ -237,12 +934,12 @@
    },
    "icon": "bug",
    "color": "#7fc96f",
-   "version": "1.0",
+   "version": "1.1",
    "files": [
     {
      "path": "SKILL.md",
-     "sha256": "db720ea83e0c40a607ee4c817168428ca453397a2a83c9a5d49ce6b1cbbae40f",
-     "size": 1917
+     "sha256": "130d564fd354a3129f2fe51db7dff8b8d827a998449e76dfd463f5fc8748d958",
+     "size": 1891
     }
    ]
   },
@@ -278,12 +975,12 @@
    },
    "icon": "scan-search",
    "color": "#6db4f2",
-   "version": "1.0",
+   "version": "1.1",
    "files": [
     {
      "path": "SKILL.md",
-     "sha256": "bde53ff313623f2f04100029fe4d34a2332f45052f1cbf8aaa9c891db580d871",
-     "size": 1387
+     "sha256": "c4fe09d941d811192207380b09a3c074474924e4af731153ce1f1b92a485d110",
+     "size": 1850
     }
    ]
   },
@@ -319,12 +1016,12 @@
    },
    "icon": "gamepad-2",
    "color": "#ee8fae",
-   "version": "1.0",
+   "version": "1.1",
    "files": [
     {
      "path": "SKILL.md",
-     "sha256": "518e3b4a4944edad867b1ecb4e9bd36a09f70716c5ef4b9d18634452469822ce",
-     "size": 1961
+     "sha256": "352c5ad03af8d4eb375720ad223fa0477a8f1b82760359b3d7a1d037fcb36a15",
+     "size": 2995
     }
    ]
   },
@@ -360,12 +1057,12 @@
    },
    "icon": "pen-line",
    "color": "#d9c3a0",
-   "version": "1.0",
+   "version": "1.1",
    "files": [
     {
      "path": "SKILL.md",
-     "sha256": "7e93b6b1063576d5bf436cfdde91ff17fbf738b787539425cded444d5848c97e",
-     "size": 1532
+     "sha256": "b04e73af123975cf13779092a408fd61eb3a1baa20ad2c5af9ce14186963acf0",
+     "size": 1805
     }
    ]
   },
@@ -606,12 +1303,12 @@
    },
    "icon": "cloud-sun",
    "color": "#6db4f2",
-   "version": "1.0",
+   "version": "1.1",
    "files": [
     {
      "path": "plugin.mjs",
-     "sha256": "9f00284352e4317486862c5c78d002b6518df95c1c06c27e8c6519a2facc1aea",
-     "size": 2893
+     "sha256": "c4eaecdb8f8499f893b7baf76657fec3e5483a312ec4de581bd3b213f91af25a",
+     "size": 3290
     }
    ]
   },
@@ -647,12 +1344,12 @@
    },
    "icon": "euro",
    "color": "#7fc96f",
-   "version": "1.0",
+   "version": "1.1",
    "files": [
     {
      "path": "plugin.mjs",
-     "sha256": "626672a058fb9dc617cd8ffbd1ed4e77911182a47cfd3c336f314de8e2cc097d",
-     "size": 1795
+     "sha256": "d0d4404a21948b62f9e7a95e0504880a9b0430a7a6c7c04a2be065d6754e4c58",
+     "size": 2513
     }
    ]
   },
@@ -688,12 +1385,12 @@
    },
    "icon": "book-open",
    "color": "#9aa3b2",
-   "version": "1.0",
+   "version": "1.1",
    "files": [
     {
      "path": "plugin.mjs",
-     "sha256": "1c5176badb8a32b27d1b39cb1baa6efadb1a931ac07125668b26009b91d23660",
-     "size": 1946
+     "sha256": "fed58d6bdf26a208900a9467127494bc2f700316dee1042f1b3ee895f8feedf5",
+     "size": 3265
     }
    ]
   },

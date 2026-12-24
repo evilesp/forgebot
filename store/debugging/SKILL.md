@@ -1,23 +1,50 @@
 ---
 name: debugging
-description: Finding the cause of an error - something crashes, gives a wrong result, is slow or fails only sometimes. Load when the first obvious fix did not help.
+description: Finding the cause of an error, crash, wrong result or slowness. Load when the first fix did not help.
 ---
 # Finding the cause
 
-The aim is to know the cause, not to make the message go away.
+## Steps
+1. Run the failing command and copy the whole output. No fix before you have seen the error yourself.
+2. Read the first error, not the last. Open the file at the line it names.
+3. Check what changed: `git log --oneline -5`, `git diff`.
+4. Write one guess: "X is wrong because Y; printing Z will show it."
+5. Print Z. If the guess is wrong, make a new one. Do not edit code for a guess that was not shown.
+6. Fix where the value first becomes wrong, not where it crashes.
+7. Run step 1 again. Remove your extra prints.
 
-1. **Reproduce.** Find the shortest command or steps that show the error every time. Write down what you expected and what happened. If it cannot be repeated, collect more: time, input, version, log.
-2. **Read** the whole message, and the first error rather than the last. Open the exact line it names.
-3. **Ask what changed:** git log, git diff, versions, settings, data.
-4. **One guess at a time.** Write it as "I think X, because Y; if so, then Z will show it". Then look at Z: print the value, call the function alone, halve the input, halve the history (`git bisect`).
-5. **Follow the wrong value back** to where it first becomes wrong. The place where it crashes is often only where it is noticed.
-6. **Fix the cause,** as small as possible. Look for the same mistake elsewhere.
-7. **Prove it:** the steps from 1 now work, a test fails without the fix and passes with it, and the other tests still pass.
+## Example
+```
+TypeError: Cannot read properties of undefined (reading 'name')
+    at greet (app.js:2:30)
+```
+Guess: `find` found nothing. Show it:
+```js
+const users = [{ id: 1, name: 'Ann' }]
+const greet = id => {
+  const user = users.find(u => u.id === id)
+  console.log('id', JSON.stringify(id), 'user', user)
+  return `Hello ${user?.name ?? 'stranger'}`
+}
+greet('1')
+```
+It prints `id "1" user undefined`: the id arrives as text. Fix at the source: `greet(Number(input))`, not only `?.`.
 
-Warning signs that you are guessing: the third change without a new finding; a `try` around the problem; a longer waiting time; "it should work now" without having run it. Then stop, take back your changes and go to step 4.
+## Usual causes
+| Sign | Look for |
+|---|---|
+| `undefined` / `None` | a search that found nothing, a missing `await`, a misspelled key |
+| `[object Promise]` | missing `await` |
+| `"1" + 1 = "11"` | number read as text |
+| `ENOENT`, file not found | path relative to another folder |
+| `EADDRINUSE` | the port is taken: take another, do not stop unknown programs |
+| fails only sometimes | order, time, shared state: run it 50 times |
+| slow | measure first; a request or query inside a loop |
 
-- **Fails only sometimes:** order, time, shared state, missing await, random numbers, time zone. Run it 50 times in a loop and count.
-- **Slow:** measure first. Look for work inside loops, one request for each row, missing index, the same thing computed again and again.
-- **Works here, not there:** compare versions, environment variables, paths, upper and lower case in file names, line endings, rights.
+## Do not
+- Put `try` around the problem to hide it.
+- Add waiting time and hope.
+- Say "it should work now" without running it.
 
-At the end tell the user in plain words: what was wrong, why, what you changed, how you checked it.
+## Check
+- [ ] Tell the user: what was wrong, why, what changed, how you checked it
