@@ -1,0 +1,1044 @@
+{
+ "items": [
+  {
+   "id": "3d-design",
+   "kind": "skill",
+   "name": {
+    "en": "3D design",
+    "pl": "Projektowanie 3D",
+    "de": "3D-Konstruktion",
+    "es": "Diseño 3D",
+    "fr": "Conception 3D",
+    "pt": "Design 3D",
+    "zh": "3D 设计"
+   },
+   "description": {
+    "en": "Real objects for 3D printing: holders, boxes, parts. With the right gaps, walls and a look at the result.",
+    "pl": "Prawdziwe przedmioty do druku 3D: uchwyty, pudełka, części. Z dobrymi luzami, ściankami i sprawdzeniem wyniku.",
+    "de": "Echte Dinge für den 3D-Druck: Halter, Dosen, Teile. Mit passendem Spiel, guten Wänden und einem Blick auf das Ergebnis.",
+    "es": "Objetos reales para imprimir en 3D: soportes, cajas, piezas. Con holguras y paredes correctas, y revisando el resultado.",
+    "fr": "De vrais objets à imprimer en 3D : supports, boîtes, pièces. Avec les bons jeux et parois, et un regard sur le résultat.",
+    "pt": "Objetos reais para impressão 3D: suportes, caixas, peças. Com folgas e paredes certas e verificação do resultado.",
+    "zh": "可 3D 打印的实物：支架、盒子、零件。公差与壁厚合理，并检查成品。"
+   },
+   "category": {
+    "en": "Design",
+    "pl": "Projektowanie",
+    "de": "Gestaltung",
+    "es": "Diseño",
+    "fr": "Création",
+    "pt": "Design",
+    "zh": "设计"
+   },
+   "icon": "box",
+   "color": "#ef7d6d",
+   "version": "1.0",
+   "files": [
+    {
+     "path": "SKILL.md",
+     "sha256": "3a4c5753c8201342be9e57cbe187a152035cddd4d01ee05d8484464933fe557a",
+     "size": 3305
+    }
+   ]
+  },
+  {
+   "id": "3d-scenes",
+   "kind": "skill",
+   "name": {
+    "en": "3D scenes for pages",
+    "pl": "Sceny 3D na strony",
+    "de": "3D-Szenen für Webseiten",
+    "es": "Escenas 3D para webs",
+    "fr": "Scènes 3D pour le web",
+    "pt": "Cenas 3D para sites",
+    "zh": "网页 3D 场景"
+   },
+   "description": {
+    "en": "Lively 3D on web pages: product views, backgrounds, small worlds. Good light, smooth movement.",
+    "pl": "Żywe 3D na stronach: widoki produktów, tła, małe światy. Dobre światło i płynny ruch.",
+    "de": "Lebendiges 3D auf Webseiten: Produkte, Hintergründe, kleine Welten. Gutes Licht, flüssige Bewegung.",
+    "es": "3D vivo en páginas web: productos, fondos, pequeños mundos. Buena luz y movimiento fluido.",
+    "fr": "De la 3D vivante sur le web : produits, arrière-plans, petits mondes. Belle lumière, mouvement fluide.",
+    "pt": "3D vivo em sites: produtos, fundos, pequenos mundos. Boa luz e movimento suave.",
+    "zh": "网页上的生动 3D：产品展示、背景、小世界。光线自然，动作流畅。"
+   },
+   "category": {
+    "en": "Design",
+    "pl": "Projektowanie",
+    "de": "Gestaltung",
+    "es": "Diseño",
+    "fr": "Création",
+    "pt": "Design",
+    "zh": "设计"
+   },
+   "icon": "orbit",
+   "color": "#a98be8",
+   "version": "1.0",
+   "files": [
+    {
+     "path": "SKILL.md",
+     "sha256": "1282f19043352fa2158029bd455ec4e8ce59fd157c5bf1f8af26c67cfc602885",
+     "size": 2140
+    }
+   ]
+  },
+  {
+   "id": "web-design",
+   "kind": "skill",
+   "name": {
+    "en": "Web design",
+    "pl": "Projektowanie stron",
+    "de": "Webdesign",
+    "es": "Diseño web",
+    "fr": "Design web",
+    "pt": "Web design",
+    "zh": "网页设计"
+   },
+   "description": {
+    "en": "Pages and interfaces with a look of their own instead of a template: type, color, space, movement.",
+    "pl": "Strony i interfejsy z własnym charakterem zamiast szablonu: pismo, kolor, odstępy, ruch.",
+    "de": "Seiten und Oberflächen mit eigenem Gesicht statt Schablone: Schrift, Farbe, Raum, Bewegung.",
+    "es": "Páginas e interfaces con carácter propio, no de plantilla: letra, color, espacio, movimiento.",
+    "fr": "Des pages et interfaces avec du caractère, pas un modèle : typographie, couleur, espace, mouvement.",
+    "pt": "Páginas e interfaces com caráter próprio, não de modelo: tipografia, cor, espaço, movimento.",
+    "zh": "有个性的页面与界面，而非模板：字体、色彩、留白、动效。"
+   },
+   "category": {
+    "en": "Design",
+    "pl": "Projektowanie",
+    "de": "Gestaltung",
+    "es": "Diseño",
+    "fr": "Création",
+    "pt": "Design",
+    "zh": "设计"
+   },
+   "icon": "layout-template",
+   "color": "#f2a271",
+   "version": "1.0",
+   "files": [
+    {
+     "path": "SKILL.md",
+     "sha256": "d3c3cd5c48bf060c099a8142690673aced8ce506e6cbaa714a2917e38a94c4a3",
+     "size": 2669
+    }
+   ]
+  },
+  {
+   "id": "presentations",
+   "kind": "skill",
+   "name": {
+    "en": "Presentations",
+    "pl": "Prezentacje",
+    "de": "Präsentationen",
+    "es": "Presentaciones",
+    "fr": "Présentations",
+    "pt": "Apresentações",
+    "zh": "演示文稿"
+   },
+   "description": {
+    "en": "Slides in one file that opens in any browser. A clear story first, then the look.",
+    "pl": "Slajdy w jednym pliku, który otworzy każda przeglądarka. Najpierw dobra opowieść, potem wygląd.",
+    "de": "Folien in einer Datei, die jeder Browser öffnet. Erst die Geschichte, dann das Aussehen.",
+    "es": "Diapositivas en un archivo que abre cualquier navegador. Primero la historia, luego el aspecto.",
+    "fr": "Des diapositives dans un seul fichier, lisible par tout navigateur. D’abord le récit, puis l’apparence.",
+    "pt": "Slides em um arquivo que abre em qualquer navegador. Primeiro a história, depois o visual.",
+    "zh": "单个文件的幻灯片，任何浏览器都能打开。先讲好故事，再做外观。"
+   },
+   "category": {
+    "en": "Design",
+    "pl": "Projektowanie",
+    "de": "Gestaltung",
+    "es": "Diseño",
+    "fr": "Création",
+    "pt": "Design",
+    "zh": "设计"
+   },
+   "icon": "presentation",
+   "color": "#efc94f",
+   "version": "1.0",
+   "files": [
+    {
+     "path": "SKILL.md",
+     "sha256": "db870ffc64625847baf9a1f38d402159f28a794a1b393206989e335901a97b96",
+     "size": 1764
+    }
+   ]
+  },
+  {
+   "id": "charts",
+   "kind": "skill",
+   "name": {
+    "en": "Data and charts",
+    "pl": "Dane i wykresy",
+    "de": "Daten und Diagramme",
+    "es": "Datos y gráficos",
+    "fr": "Données et graphiques",
+    "pt": "Dados e gráficos",
+    "zh": "数据与图表"
+   },
+   "description": {
+    "en": "Reads tables, calculates properly and draws charts that say something.",
+    "pl": "Czyta tabele, porządnie liczy i rysuje wykresy, które coś mówią.",
+    "de": "Liest Tabellen, rechnet sauber und zeichnet Diagramme mit Aussage.",
+    "es": "Lee tablas, calcula bien y dibuja gráficos que dicen algo.",
+    "fr": "Lit les tableaux, calcule juste et trace des graphiques parlants.",
+    "pt": "Lê tabelas, calcula direito e desenha gráficos que dizem algo.",
+    "zh": "读懂表格，准确计算，画出有说服力的图表。"
+   },
+   "category": {
+    "en": "Writing and knowledge",
+    "pl": "Teksty i wiedza",
+    "de": "Texte und Wissen",
+    "es": "Textos y saber",
+    "fr": "Textes et savoir",
+    "pt": "Textos e saber",
+    "zh": "写作与知识"
+   },
+   "icon": "chart-column",
+   "color": "#4cc3b5",
+   "version": "1.0",
+   "files": [
+    {
+     "path": "SKILL.md",
+     "sha256": "8ac5cad84be0343a05c6647a27036d2eb310ef2a547b762de2278985d22be2a7",
+     "size": 1805
+    }
+   ]
+  },
+  {
+   "id": "debugging",
+   "kind": "skill",
+   "name": {
+    "en": "Finding errors",
+    "pl": "Szukanie błędów",
+    "de": "Fehlersuche",
+    "es": "Buscar errores",
+    "fr": "Chasse aux erreurs",
+    "pt": "Caça a erros",
+    "zh": "排查错误"
+   },
+   "description": {
+    "en": "A calm way to the real cause when the first fix did not help.",
+    "pl": "Spokojna droga do prawdziwej przyczyny, gdy pierwsza poprawka nie pomogła.",
+    "de": "Ein ruhiger Weg zur wahren Ursache, wenn der erste Versuch nicht half.",
+    "es": "Un camino tranquilo a la causa real cuando el primer arreglo no sirvió.",
+    "fr": "Une méthode posée pour trouver la vraie cause quand la première correction échoue.",
+    "pt": "Um caminho calmo até a causa real quando o primeiro ajuste não ajudou.",
+    "zh": "首次修复无效时，稳步找出真正原因。"
+   },
+   "category": {
+    "en": "Programming",
+    "pl": "Programowanie",
+    "de": "Programmieren",
+    "es": "Programación",
+    "fr": "Programmation",
+    "pt": "Programação",
+    "zh": "编程"
+   },
+   "icon": "bug",
+   "color": "#7fc96f",
+   "version": "1.0",
+   "files": [
+    {
+     "path": "SKILL.md",
+     "sha256": "db720ea83e0c40a607ee4c817168428ca453397a2a83c9a5d49ce6b1cbbae40f",
+     "size": 1917
+    }
+   ]
+  },
+  {
+   "id": "code-review",
+   "kind": "skill",
+   "name": {
+    "en": "Code review",
+    "pl": "Przegląd kodu",
+    "de": "Code-Prüfung",
+    "es": "Revisión de código",
+    "fr": "Relecture de code",
+    "pt": "Revisão de código",
+    "zh": "代码审查"
+   },
+   "description": {
+    "en": "Finds real errors and security holes in a change, without petty remarks.",
+    "pl": "Znajduje prawdziwe błędy i luki w zmianach, bez czepiania się drobiazgów.",
+    "de": "Findet echte Fehler und Sicherheitslücken, ohne Kleinlichkeit.",
+    "es": "Encuentra errores reales y fallos de seguridad, sin nimiedades.",
+    "fr": "Trouve les vraies erreurs et failles, sans chipoter.",
+    "pt": "Encontra erros reais e falhas de segurança, sem implicância.",
+    "zh": "找出改动中的真实错误与安全漏洞，不纠缠细枝末节。"
+   },
+   "category": {
+    "en": "Programming",
+    "pl": "Programowanie",
+    "de": "Programmieren",
+    "es": "Programación",
+    "fr": "Programmation",
+    "pt": "Programação",
+    "zh": "编程"
+   },
+   "icon": "scan-search",
+   "color": "#6db4f2",
+   "version": "1.0",
+   "files": [
+    {
+     "path": "SKILL.md",
+     "sha256": "bde53ff313623f2f04100029fe4d34a2332f45052f1cbf8aaa9c891db580d871",
+     "size": 1387
+    }
+   ]
+  },
+  {
+   "id": "games-2d",
+   "kind": "skill",
+   "name": {
+    "en": "Small 2D games",
+    "pl": "Małe gry 2D",
+    "de": "Kleine 2D-Spiele",
+    "es": "Juegos 2D pequeños",
+    "fr": "Petits jeux 2D",
+    "pt": "Pequenos jogos 2D",
+    "zh": "2D 小游戏"
+   },
+   "description": {
+    "en": "Browser games that feel good: controls, sound, effects, balance.",
+    "pl": "Gry w przeglądarce, w które dobrze się gra: sterowanie, dźwięk, efekty, poziom trudności.",
+    "de": "Browserspiele, die sich gut anfühlen: Steuerung, Ton, Effekte, Balance.",
+    "es": "Juegos de navegador que dan gusto: controles, sonido, efectos, equilibrio.",
+    "fr": "Des jeux de navigateur agréables : commandes, son, effets, équilibre.",
+    "pt": "Jogos de navegador gostosos de jogar: controles, som, efeitos, equilíbrio.",
+    "zh": "手感出色的浏览器游戏：操控、音效、特效、平衡。"
+   },
+   "category": {
+    "en": "Programming",
+    "pl": "Programowanie",
+    "de": "Programmieren",
+    "es": "Programación",
+    "fr": "Programmation",
+    "pt": "Programação",
+    "zh": "编程"
+   },
+   "icon": "gamepad-2",
+   "color": "#ee8fae",
+   "version": "1.0",
+   "files": [
+    {
+     "path": "SKILL.md",
+     "sha256": "518e3b4a4944edad867b1ecb4e9bd36a09f70716c5ef4b9d18634452469822ce",
+     "size": 1961
+    }
+   ]
+  },
+  {
+   "id": "clear-writing",
+   "kind": "skill",
+   "name": {
+    "en": "Clear writing",
+    "pl": "Dobre teksty",
+    "de": "Klar schreiben",
+    "es": "Escribir claro",
+    "fr": "Écrire clairement",
+    "pt": "Escrita clara",
+    "zh": "清晰写作"
+   },
+   "description": {
+    "en": "E-mails, articles, descriptions and applications that sound like a person wrote them.",
+    "pl": "Maile, artykuły, opisy i podania, które brzmią, jakby napisał je człowiek.",
+    "de": "Mails, Artikel, Beschreibungen und Bewerbungen, die nach Mensch klingen.",
+    "es": "Correos, artículos, descripciones y solicitudes que suenan a persona.",
+    "fr": "E-mails, articles, descriptions et candidatures qui sonnent humains.",
+    "pt": "E-mails, artigos, descrições e candidaturas que soam humanos.",
+    "zh": "邮件、文章、介绍与申请，读起来像真人所写。"
+   },
+   "category": {
+    "en": "Writing and knowledge",
+    "pl": "Teksty i wiedza",
+    "de": "Texte und Wissen",
+    "es": "Textos y saber",
+    "fr": "Textes et savoir",
+    "pt": "Textos e saber",
+    "zh": "写作与知识"
+   },
+   "icon": "pen-line",
+   "color": "#d9c3a0",
+   "version": "1.0",
+   "files": [
+    {
+     "path": "SKILL.md",
+     "sha256": "7e93b6b1063576d5bf436cfdde91ff17fbf738b787539425cded444d5848c97e",
+     "size": 1532
+    }
+   ]
+  },
+  {
+   "id": "ocean",
+   "kind": "mod",
+   "name": {
+    "en": "Ocean",
+    "pl": "Ocean",
+    "de": "Ozean",
+    "es": "Océano",
+    "fr": "Océan",
+    "pt": "Oceano",
+    "zh": "海洋"
+   },
+   "description": {
+    "en": "Cool blue tones, light and dark.",
+    "pl": "Chłodne niebieskie tony, jasne i ciemne.",
+    "de": "Kühle Blautöne, hell und dunkel.",
+    "es": "Azules fríos, claro y oscuro.",
+    "fr": "Des bleus frais, clair et sombre.",
+    "pt": "Tons azuis frios, claro e escuro.",
+    "zh": "清凉蓝调，含浅色与深色。"
+   },
+   "category": {
+    "en": "Colors",
+    "pl": "Kolory",
+    "de": "Farben",
+    "es": "Colores",
+    "fr": "Couleurs",
+    "pt": "Cores",
+    "zh": "配色"
+   },
+   "icon": "waves-horizontal",
+   "color": "#1f7fa8",
+   "version": "1.0",
+   "files": [
+    {
+     "path": "style.css",
+     "sha256": "ac0b390a80ab8efb3238f283c59e876ff467c29019a44aade2076fb5c6ea3176",
+     "size": 526
+    }
+   ]
+  },
+  {
+   "id": "forest",
+   "kind": "mod",
+   "name": {
+    "en": "Forest",
+    "pl": "Las",
+    "de": "Wald",
+    "es": "Bosque",
+    "fr": "Forêt",
+    "pt": "Floresta",
+    "zh": "森林"
+   },
+   "description": {
+    "en": "Quiet greens, light and dark.",
+    "pl": "Spokojna zieleń, jasna i ciemna.",
+    "de": "Ruhige Grüntöne, hell und dunkel.",
+    "es": "Verdes tranquilos, claro y oscuro.",
+    "fr": "Des verts paisibles, clair et sombre.",
+    "pt": "Verdes tranquilos, claro e escuro.",
+    "zh": "宁静绿调，含浅色与深色。"
+   },
+   "category": {
+    "en": "Colors",
+    "pl": "Kolory",
+    "de": "Farben",
+    "es": "Colores",
+    "fr": "Couleurs",
+    "pt": "Cores",
+    "zh": "配色"
+   },
+   "icon": "trees",
+   "color": "#4d7f3a",
+   "version": "1.0",
+   "files": [
+    {
+     "path": "style.css",
+     "sha256": "384b3714f531c6f2a3ddd47e5a443f41ce2533cd6ccf33f3c32454113e4bd1e3",
+     "size": 527
+    }
+   ]
+  },
+  {
+   "id": "graphite",
+   "kind": "mod",
+   "name": {
+    "en": "Graphite",
+    "pl": "Grafit",
+    "de": "Graphit",
+    "es": "Grafito",
+    "fr": "Graphite",
+    "pt": "Grafite",
+    "zh": "石墨"
+   },
+   "description": {
+    "en": "Almost without color. Only the bots stay colorful.",
+    "pl": "Prawie bez koloru. Kolorowe zostają tylko boty.",
+    "de": "Fast ohne Farbe. Bunt bleiben nur die Bots.",
+    "es": "Casi sin color. Solo los bots siguen en color.",
+    "fr": "Presque sans couleur. Seuls les bots restent colorés.",
+    "pt": "Quase sem cor. Só os bots continuam coloridos.",
+    "zh": "几乎无色，只有机器人保持彩色。"
+   },
+   "category": {
+    "en": "Colors",
+    "pl": "Kolory",
+    "de": "Farben",
+    "es": "Colores",
+    "fr": "Couleurs",
+    "pt": "Cores",
+    "zh": "配色"
+   },
+   "icon": "pencil",
+   "color": "#5f6066",
+   "version": "1.0",
+   "files": [
+    {
+     "path": "style.css",
+     "sha256": "69299e5e073a2d50fc355a9e576c2c4bdb815fc571049509794dcdaffa9249d0",
+     "size": 629
+    }
+   ]
+  },
+  {
+   "id": "focus-timer",
+   "kind": "mod",
+   "name": {
+    "en": "Focus timer",
+    "pl": "Minutnik skupienia",
+    "de": "Fokus-Uhr",
+    "es": "Temporizador",
+    "fr": "Minuteur",
+    "pt": "Temporizador",
+    "zh": "专注计时"
+   },
+   "description": {
+    "en": "Work and breaks by the clock, in the panel on the right.",
+    "pl": "Praca i przerwy z zegarkiem w panelu po prawej.",
+    "de": "Arbeit und Pausen nach der Uhr, im rechten Bereich.",
+    "es": "Trabajo y descansos con reloj, en el panel derecho.",
+    "fr": "Travail et pauses à l’heure, dans le panneau de droite.",
+    "pt": "Trabalho e pausas no relógio, no painel à direita.",
+    "zh": "在右侧面板按时工作与休息。"
+   },
+   "category": {
+    "en": "Small panels",
+    "pl": "Małe panele",
+    "de": "Kleine Bereiche",
+    "es": "Paneles pequeños",
+    "fr": "Petits panneaux",
+    "pt": "Painéis pequenos",
+    "zh": "小面板"
+   },
+   "icon": "timer",
+   "color": "#d9733a",
+   "version": "1.0",
+   "files": [
+    {
+     "path": "panel.html",
+     "sha256": "941b0f40ec9164004c8f9c0c6b72c3e3064ffd347eb21ce9a7427bb8ffb2d6a8",
+     "size": 3889
+    }
+   ]
+  },
+  {
+   "id": "color-studio",
+   "kind": "mod",
+   "name": {
+    "en": "Color studio",
+    "pl": "Pracownia kolorów",
+    "de": "Farbstudio",
+    "es": "Estudio de color",
+    "fr": "Atelier de couleurs",
+    "pt": "Estúdio de cores",
+    "zh": "色彩工坊"
+   },
+   "description": {
+    "en": "Mix a color, get its tones, matching colors and a check whether text on it is readable.",
+    "pl": "Zmieszaj kolor, zobacz odcienie, pasujące kolory i czytelność tekstu.",
+    "de": "Farbe mischen, Abstufungen und passende Farben sehen, Lesbarkeit prüfen.",
+    "es": "Mezcla un color y mira sus tonos, combinaciones y legibilidad.",
+    "fr": "Mélangez une couleur, voyez ses nuances, accords et lisibilité.",
+    "pt": "Misture uma cor e veja tons, combinações e legibilidade.",
+    "zh": "调出颜色，查看色阶、搭配与文字可读性。"
+   },
+   "category": {
+    "en": "Small panels",
+    "pl": "Małe panele",
+    "de": "Kleine Bereiche",
+    "es": "Paneles pequeños",
+    "fr": "Petits panneaux",
+    "pt": "Painéis pequenos",
+    "zh": "小面板"
+   },
+   "icon": "palette",
+   "color": "#a98be8",
+   "version": "1.0",
+   "files": [
+    {
+     "path": "panel.html",
+     "sha256": "9aa8e69ceec440165c398b562725827f089a23d41686f925924e1855a6270744",
+     "size": 4529
+    }
+   ]
+  },
+  {
+   "id": "weather",
+   "kind": "plugin",
+   "name": {
+    "en": "Weather",
+    "pl": "Pogoda",
+    "de": "Wetter",
+    "es": "El tiempo",
+    "fr": "Météo",
+    "pt": "Clima",
+    "zh": "天气"
+   },
+   "description": {
+    "en": "Weather now and for up to 14 days, anywhere. Asks open-meteo.com, no key needed.",
+    "pl": "Pogoda teraz i na 14 dni, w każdym miejscu. Pyta open-meteo.com, bez klucza.",
+    "de": "Wetter jetzt und bis zu 14 Tage, überall. Fragt open-meteo.com, ohne Schlüssel.",
+    "es": "El tiempo ahora y hasta 14 días, en cualquier lugar. Usa open-meteo.com, sin clave.",
+    "fr": "La météo maintenant et sur 14 jours, partout. Via open-meteo.com, sans clé.",
+    "pt": "O tempo agora e até 14 dias, em qualquer lugar. Usa open-meteo.com, sem chave.",
+    "zh": "任意地点的实时天气与 14 天预报。数据来自 open-meteo.com，无需密钥。"
+   },
+   "category": {
+    "en": "Data from the internet",
+    "pl": "Dane z internetu",
+    "de": "Daten aus dem Internet",
+    "es": "Datos de internet",
+    "fr": "Données d’Internet",
+    "pt": "Dados da internet",
+    "zh": "网络数据"
+   },
+   "icon": "cloud-sun",
+   "color": "#6db4f2",
+   "version": "1.0",
+   "files": [
+    {
+     "path": "plugin.mjs",
+     "sha256": "9f00284352e4317486862c5c78d002b6518df95c1c06c27e8c6519a2facc1aea",
+     "size": 2893
+    }
+   ]
+  },
+  {
+   "id": "currencies",
+   "kind": "plugin",
+   "name": {
+    "en": "Currencies",
+    "pl": "Waluty",
+    "de": "Währungen",
+    "es": "Divisas",
+    "fr": "Devises",
+    "pt": "Moedas",
+    "zh": "汇率"
+   },
+   "description": {
+    "en": "Converts money at the rate of the European Central Bank, also for past days. No key needed.",
+    "pl": "Przelicza pieniądze po kursie Europejskiego Banku Centralnego, także z dawnych dni. Bez klucza.",
+    "de": "Rechnet zum Kurs der Europäischen Zentralbank um, auch für frühere Tage. Ohne Schlüssel.",
+    "es": "Convierte al tipo del Banco Central Europeo, también de días pasados. Sin clave.",
+    "fr": "Convertit au taux de la Banque centrale européenne, même passé. Sans clé.",
+    "pt": "Converte pela taxa do Banco Central Europeu, também de dias passados. Sem chave.",
+    "zh": "按欧洲央行汇率换算，支持历史日期，无需密钥。"
+   },
+   "category": {
+    "en": "Data from the internet",
+    "pl": "Dane z internetu",
+    "de": "Daten aus dem Internet",
+    "es": "Datos de internet",
+    "fr": "Données d’Internet",
+    "pt": "Dados da internet",
+    "zh": "网络数据"
+   },
+   "icon": "euro",
+   "color": "#7fc96f",
+   "version": "1.0",
+   "files": [
+    {
+     "path": "plugin.mjs",
+     "sha256": "626672a058fb9dc617cd8ffbd1ed4e77911182a47cfd3c336f314de8e2cc097d",
+     "size": 1795
+    }
+   ]
+  },
+  {
+   "id": "wikipedia",
+   "kind": "plugin",
+   "name": {
+    "en": "Wikipedia",
+    "pl": "Wikipedia",
+    "de": "Wikipedia",
+    "es": "Wikipedia",
+    "fr": "Wikipédia",
+    "pt": "Wikipédia",
+    "zh": "维基百科"
+   },
+   "description": {
+    "en": "Searches and reads articles in any language.",
+    "pl": "Szuka i czyta artykuły w każdym języku.",
+    "de": "Sucht und liest Artikel in jeder Sprache.",
+    "es": "Busca y lee artículos en cualquier idioma.",
+    "fr": "Cherche et lit des articles dans toutes les langues.",
+    "pt": "Busca e lê artigos em qualquer idioma.",
+    "zh": "搜索并阅读任意语言的条目。"
+   },
+   "category": {
+    "en": "Data from the internet",
+    "pl": "Dane z internetu",
+    "de": "Daten aus dem Internet",
+    "es": "Datos de internet",
+    "fr": "Données d’Internet",
+    "pt": "Dados da internet",
+    "zh": "网络数据"
+   },
+   "icon": "book-open",
+   "color": "#9aa3b2",
+   "version": "1.0",
+   "files": [
+    {
+     "path": "plugin.mjs",
+     "sha256": "1c5176badb8a32b27d1b39cb1baa6efadb1a931ac07125668b26009b91d23660",
+     "size": 1946
+    }
+   ]
+  },
+  {
+   "id": "reviewer",
+   "kind": "bot",
+   "name": {
+    "en": "Hawk, the reviewer",
+    "pl": "Hawk, recenzja kodu",
+    "de": "Hawk, Code-Prüfung",
+    "es": "Hawk, revisión",
+    "fr": "Hawk, relecture",
+    "pt": "Hawk, revisão",
+    "zh": "Hawk，审查"
+   },
+   "description": {
+    "en": "Reads every change and finds what others miss. Does not change files.",
+    "pl": "Czyta każdą zmianę i znajduje to, co innym umyka. Nie zmienia plików.",
+    "de": "Liest jede Änderung und findet, was andere übersehen. Ändert keine Dateien.",
+    "es": "Lee cada cambio y ve lo que otros no. No modifica archivos.",
+    "fr": "Lit chaque changement et voit ce qui échappe aux autres. Ne modifie rien.",
+    "pt": "Lê cada mudança e vê o que escapa aos outros. Não altera arquivos.",
+    "zh": "审读每处改动，发现他人遗漏之处，不修改文件。"
+   },
+   "category": {
+    "en": "Programming",
+    "pl": "Programowanie",
+    "de": "Programmieren",
+    "es": "Programación",
+    "fr": "Programmation",
+    "pt": "Programação",
+    "zh": "编程"
+   },
+   "icon": "scan-search",
+   "color": "#6db4f2",
+   "look": {
+    "shape": "gem",
+    "color": "#6db4f2",
+    "eyes": "glasses",
+    "mouth": "flat",
+    "extra": "none",
+    "fur": 0.35
+   },
+   "version": "1.0",
+   "files": [
+    {
+     "path": "bot.json",
+     "sha256": "8f90712b37eaa93431b97386d5ebca6b4309cb2185fefcb27b82fd3f17f3c3cb",
+     "size": 538
+    }
+   ]
+  },
+  {
+   "id": "tester",
+   "kind": "bot",
+   "name": {
+    "en": "Pip, the tester",
+    "pl": "Pip, testowanie",
+    "de": "Pip, Tests",
+    "es": "Pip, pruebas",
+    "fr": "Pip, tests",
+    "pt": "Pip, testes",
+    "zh": "Pip，测试"
+   },
+   "description": {
+    "en": "Tries everything out: clicks, borders, strange input. Says exactly what broke.",
+    "pl": "Wszystko wypróbowuje: kliknięcia, skrajne wartości, dziwne dane. Mówi dokładnie, co się zepsuło.",
+    "de": "Probiert alles aus: Klicks, Grenzfälle, seltsame Eingaben. Sagt genau, was kaputtging.",
+    "es": "Lo prueba todo: clics, límites, datos raros. Dice exactamente qué falló.",
+    "fr": "Essaie tout : clics, limites, saisies étranges. Dit précisément ce qui a cassé.",
+    "pt": "Testa tudo: cliques, limites, entradas estranhas. Diz exatamente o que quebrou.",
+    "zh": "什么都试：点击、边界、怪异输入，并准确说明哪里坏了。"
+   },
+   "category": {
+    "en": "Programming",
+    "pl": "Programowanie",
+    "de": "Programmieren",
+    "es": "Programación",
+    "fr": "Programmation",
+    "pt": "Programação",
+    "zh": "编程"
+   },
+   "icon": "flask-conical",
+   "color": "#efc94f",
+   "look": {
+    "shape": "egg",
+    "color": "#efc94f",
+    "eyes": "wide",
+    "mouth": "o",
+    "extra": "antenna",
+    "fur": 0.6
+   },
+   "version": "1.0",
+   "files": [
+    {
+     "path": "bot.json",
+     "sha256": "b53362c54dee88fbf2493bccc838d592602a3c8cd999d506a772ca22f37c38fa",
+     "size": 548
+    }
+   ]
+  },
+  {
+   "id": "designer",
+   "kind": "bot",
+   "name": {
+    "en": "Lila, the designer",
+    "pl": "Lila, projektowanie",
+    "de": "Lila, Design",
+    "es": "Lila, diseño",
+    "fr": "Lila, design",
+    "pt": "Lila, design",
+    "zh": "Lila，设计"
+   },
+   "description": {
+    "en": "Gives pages and apps a look of their own, and looks at the result.",
+    "pl": "Nadaje stronom i aplikacjom własny charakter i ogląda wynik.",
+    "de": "Gibt Seiten und Apps ein eigenes Gesicht und prüft das Ergebnis.",
+    "es": "Da carácter propio a páginas y apps, y revisa el resultado.",
+    "fr": "Donne du caractère aux pages et applis, et regarde le résultat.",
+    "pt": "Dá caráter próprio a páginas e apps e confere o resultado.",
+    "zh": "赋予页面与应用独特外观，并查看成品。"
+   },
+   "category": {
+    "en": "Design",
+    "pl": "Projektowanie",
+    "de": "Gestaltung",
+    "es": "Diseño",
+    "fr": "Création",
+    "pt": "Design",
+    "zh": "设计"
+   },
+   "icon": "brush",
+   "color": "#a98be8",
+   "look": {
+    "shape": "flower",
+    "color": "#a98be8",
+    "eyes": "happy",
+    "mouth": "smile",
+    "extra": "pencil",
+    "fur": 0.7
+   },
+   "version": "1.0",
+   "files": [
+    {
+     "path": "bot.json",
+     "sha256": "77f349ca96b14a2f8bb8ca4abc8bf1cf2ef1f3fa5fdd9d566cc5cf29a0646b54",
+     "size": 559
+    }
+   ]
+  },
+  {
+   "id": "maker3d",
+   "kind": "bot",
+   "name": {
+    "en": "Klocek, 3D objects",
+    "pl": "Klocek, bryły 3D",
+    "de": "Klocek, 3D-Objekte",
+    "es": "Klocek, objetos 3D",
+    "fr": "Klocek, objets 3D",
+    "pt": "Klocek, objetos 3D",
+    "zh": "Klocek，3D 物体"
+   },
+   "description": {
+    "en": "Designs things you can print: from a hook to a housing.",
+    "pl": "Projektuje rzeczy do wydrukowania: od haczyka po obudowę.",
+    "de": "Entwirft Dinge zum Drucken: vom Haken bis zum Gehäuse.",
+    "es": "Diseña cosas para imprimir: de un gancho a una carcasa.",
+    "fr": "Conçoit des objets à imprimer : du crochet au boîtier.",
+    "pt": "Projeta coisas para imprimir: de um gancho a uma caixa.",
+    "zh": "设计可打印的物品：从挂钩到外壳。"
+   },
+   "category": {
+    "en": "Design",
+    "pl": "Projektowanie",
+    "de": "Gestaltung",
+    "es": "Diseño",
+    "fr": "Création",
+    "pt": "Design",
+    "zh": "设计"
+   },
+   "icon": "printer",
+   "color": "#ef7d6d",
+   "look": {
+    "shape": "gear",
+    "color": "#ef7d6d",
+    "eyes": "round",
+    "mouth": "smile",
+    "extra": "wrench",
+    "fur": 0.4
+   },
+   "version": "1.0",
+   "files": [
+    {
+     "path": "bot.json",
+     "sha256": "a897c3cc347297deb407245a37b5449c4b1dded0b86c796fda249185d0117476",
+     "size": 522
+    }
+   ]
+  },
+  {
+   "id": "writer",
+   "kind": "bot",
+   "name": {
+    "en": "Vera, the writer",
+    "pl": "Vera, teksty",
+    "de": "Vera, Texte",
+    "es": "Vera, textos",
+    "fr": "Vera, textes",
+    "pt": "Vera, textos",
+    "zh": "Vera，写作"
+   },
+   "description": {
+    "en": "Writes and improves texts so that they sound natural.",
+    "pl": "Pisze i poprawia teksty tak, żeby brzmiały naturalnie.",
+    "de": "Schreibt und verbessert Texte, bis sie natürlich klingen.",
+    "es": "Escribe y mejora textos para que suenen naturales.",
+    "fr": "Écrit et améliore des textes pour qu’ils sonnent juste.",
+    "pt": "Escreve e melhora textos para soarem naturais.",
+    "zh": "撰写并润色文字，使其自然流畅。"
+   },
+   "category": {
+    "en": "Writing and knowledge",
+    "pl": "Teksty i wiedza",
+    "de": "Texte und Wissen",
+    "es": "Textos y saber",
+    "fr": "Textes et savoir",
+    "pt": "Textos e saber",
+    "zh": "写作与知识"
+   },
+   "icon": "feather",
+   "color": "#ee8fae",
+   "look": {
+    "shape": "drop",
+    "color": "#ee8fae",
+    "eyes": "sleepy",
+    "mouth": "smile",
+    "extra": "scarf",
+    "fur": 0.65
+   },
+   "version": "1.0",
+   "files": [
+    {
+     "path": "bot.json",
+     "sha256": "73b3831bccbab4256c8f94dbbd9bad251fc0d61a72200d73ad44be808261302a",
+     "size": 495
+    }
+   ]
+  },
+  {
+   "id": "researcher",
+   "kind": "bot",
+   "name": {
+    "en": "Orbit, the researcher",
+    "pl": "Orbit, badania",
+    "de": "Orbit, Recherche",
+    "es": "Orbit, investigación",
+    "fr": "Orbit, recherche",
+    "pt": "Orbit, pesquisa",
+    "zh": "Orbit，调研"
+   },
+   "description": {
+    "en": "Searches several sources, compares them and says how sure it is.",
+    "pl": "Szuka w kilku źródłach, porównuje je i mówi, na ile to pewne.",
+    "de": "Sucht in mehreren Quellen, vergleicht und sagt, wie sicher es ist.",
+    "es": "Busca en varias fuentes, compara y dice cuán seguro es.",
+    "fr": "Cherche dans plusieurs sources, compare et dit le degré de certitude.",
+    "pt": "Busca em várias fontes, compara e diz o quão certo é.",
+    "zh": "查阅多方来源，比较并说明可信度。"
+   },
+   "category": {
+    "en": "Writing and knowledge",
+    "pl": "Teksty i wiedza",
+    "de": "Texte und Wissen",
+    "es": "Textos y saber",
+    "fr": "Textes et savoir",
+    "pt": "Textos e saber",
+    "zh": "写作与知识"
+   },
+   "icon": "telescope",
+   "color": "#4cc3b5",
+   "look": {
+    "shape": "planet",
+    "color": "#4cc3b5",
+    "eyes": "stars",
+    "mouth": "none",
+    "extra": "none",
+    "fur": 0.45
+   },
+   "version": "1.0",
+   "files": [
+    {
+     "path": "bot.json",
+     "sha256": "6049cb8e7bd9fa8387fbb233a9adbcbdb3232507820e8c6357cb22979c8babfe",
+     "size": 570
+    }
+   ]
+  },
+  {
+   "id": "teacher",
+   "kind": "bot",
+   "name": {
+    "en": "Sowa, the teacher",
+    "pl": "Sowa, nauka",
+    "de": "Sowa, Lernen",
+    "es": "Sowa, aprender",
+    "fr": "Sowa, apprendre",
+    "pt": "Sowa, aprender",
+    "zh": "Sowa，学习"
+   },
+   "description": {
+    "en": "Explains anything step by step and checks whether it has been understood.",
+    "pl": "Tłumaczy wszystko krok po kroku i sprawdza, czy to jasne.",
+    "de": "Erklärt alles Schritt für Schritt und prüft, ob es klar ist.",
+    "es": "Explica todo paso a paso y comprueba que se entiende.",
+    "fr": "Explique tout pas à pas et vérifie que c’est compris.",
+    "pt": "Explica tudo passo a passo e confere se ficou claro.",
+    "zh": "循序讲解任何内容，并确认是否理解。"
+   },
+   "category": {
+    "en": "Writing and knowledge",
+    "pl": "Teksty i wiedza",
+    "de": "Texte und Wissen",
+    "es": "Textos y saber",
+    "fr": "Textes et savoir",
+    "pt": "Textos e saber",
+    "zh": "写作与知识"
+   },
+   "icon": "graduation-cap",
+   "color": "#d9c3a0",
+   "look": {
+    "shape": "cat",
+    "color": "#d9c3a0",
+    "eyes": "glasses",
+    "mouth": "none",
+    "extra": "cap",
+    "fur": 0.8
+   },
+   "version": "1.0",
+   "files": [
+    {
+     "path": "bot.json",
+     "sha256": "59e821828b717eb6ae57ae864862dd7c34139bfd0a19136a383b8ced4186fea9",
+     "size": 560
+    }
+   ]
+  }
+ ]
+}

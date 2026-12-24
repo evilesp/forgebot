@@ -1,0 +1,27 @@
+<!doctype html><meta charset="utf-8"><title>Colors</title>
+<style>
+:root{color-scheme:light dark;--ink:#1d1d1f;--soft:#6a6a70;--line:rgba(0,0,0,.13);--bg:#ffffff}
+@media(prefers-color-scheme:dark){:root{--ink:#f5f5f7;--soft:#a1a1a6;--line:rgba(255,255,255,.15);--bg:#161617}}
+*{box-sizing:border-box}body{margin:0;padding:22px;background:var(--bg);color:var(--ink);font:14px/1.5 system-ui,sans-serif}
+h2{font-size:13px;font-weight:560;color:var(--soft);margin:26px 0 8px}label{display:grid;grid-template-columns:90px 1fr 44px;gap:12px;align-items:center;margin:6px 0}output{text-align:right;font-variant-numeric:tabular-nums;color:var(--soft)}
+input[type=range]{accent-color:var(--c);width:100%}.big{height:110px;border-radius:16px;background:var(--c);display:flex;align-items:end;padding:14px;font:600 20px ui-monospace,monospace;user-select:all}
+.row{display:flex;border-radius:12px;overflow:hidden;height:74px}.row div{flex:1;display:flex;align-items:end;justify-content:center;padding-bottom:7px;font:11px ui-monospace,monospace;cursor:pointer;transition:flex .2s;user-select:all}.row div:hover{flex:1.7}
+.test{display:grid;grid-template-columns:1fr 1fr;gap:10px}.test div{border:1px solid var(--line);border-radius:12px;padding:14px;font-size:16px}.test small{display:block;font-size:12px;opacity:.85}
+</style>
+<div class="big" id="big"></div><div id="s" style="margin-top:14px"></div><h2 id="h1"></h2><div class="row" id="tones"></div><h2 id="h2"></h2><div class="row" id="fits"></div><h2 id="h3"></h2><div class="test" id="test"></div>
+<script>
+const W={en:['Lightness','Strength','Hue','Tones','Go well with it','Text on it','Readable','Hard to read'],pl:['Jasność','Nasycenie','Barwa','Odcienie','Pasujące kolory','Tekst na tle','Czytelne','Słabo czytelne'],de:['Helligkeit','Sättigung','Farbton','Abstufungen','Passt dazu','Text darauf','Lesbar','Schlecht lesbar'],es:['Luz','Intensidad','Tono','Matices','Combinan','Texto encima','Legible','Poco legible'],fr:['Clarté','Intensité','Teinte','Nuances','S’accordent','Texte dessus','Lisible','Peu lisible'],pt:['Luz','Intensidade','Matiz','Tons','Combinam','Texto por cima','Legível','Pouco legível'],zh:['明度','浓度','色相','色阶','搭配','文字对比','清晰','难读']}
+const w=W[(document.documentElement.lang||navigator.language).slice(0,2)]||W.en,$=i=>document.getElementById(i),v=[68,15,48]
+const lin=(L,C,H)=>{L/=100;C/=100;const a=C*Math.cos(H*Math.PI/180),b=C*Math.sin(H*Math.PI/180),l=(L+.3963377774*a+.2158037573*b)**3,m=(L-.1055613458*a-.0638541728*b)**3,s=(L-.0894841775*a-1.291485548*b)**3;return[4.0767416621*l-3.3077115913*m+.2309699292*s,-1.2684380046*l+2.6097574011*m-.3413193965*s,-.0041960863*l-.7034186147*m+1.707614701*s]}
+// Strength is lowered until the screen can show the color.
+const rgb=(L,C,H)=>{let r;for(;;C-=.4){r=lin(L,Math.max(0,C),H);if(C<=0||r.every(x=>x>-.001&&x<1.001))break}return r.map(x=>Math.min(1,Math.max(0,x)))}
+const hex=r=>'#'+r.map(x=>Math.round(255*(x<=.0031308?12.92*x:1.055*x**(1/2.4)-.055)).toString(16).padStart(2,'0')).join('')
+const lum=r=>.2126*r[0]+.7152*r[1]+.0722*r[2],ratio=(a,b)=>{const[x,y]=[lum(a),lum(b)].sort((p,q)=>q-p);return(x+.05)/(y+.05)}
+const on=r=>lum(r)>.3?'#1d1d1f':'#fff'
+const strip=(id,list)=>$(id).replaceChildren(...list.map(c=>{const r=rgb(...c),d=document.createElement('div');d.style.cssText=`background:${hex(r)};color:${on(r)}`;d.textContent=hex(r);d.onclick=()=>{v.splice(0,3,...c.map(Math.round));draw()};return d}))
+function draw(){const r=rgb(...v),h=hex(r);document.documentElement.style.setProperty('--c',h);$('big').textContent=h;$('big').style.color=on(r);[...$('s').querySelectorAll('input')].forEach((e,i)=>{e.value=v[i];e.nextElementSibling.value=v[i]+(i===2?'°':'')})
+strip('tones',[95,85,74,63,52,41,30].map(L=>[L,v[1]*(L>90?.35:1),v[2]]));strip('fits',[0,30,150,180,210].map(d=>[v[0],v[1],(v[2]+d)%360]))
+$('test').replaceChildren(...[[1,1,1],[.012,.011,.01]].map(t=>{const k=ratio(r,t),d=document.createElement('div');d.style.cssText=`background:${h};color:${hex(t)}`;d.textContent='Abc 123';const s=document.createElement('small');s.textContent=`${k.toFixed(1)} : 1 · ${w[k>=4.5?6:7]}`;d.append(s);return d}))}
+;[100,30,360].forEach((max,i)=>{const l=document.createElement('label'),e=document.createElement('input'),o=document.createElement('output');e.type='range';e.max=max;e.oninput=()=>{v[i]=+e.value;draw()};l.append(w[i],e,o);$('s').append(l)})
+$('h1').textContent=w[3];$('h2').textContent=w[4];$('h3').textContent=w[5];draw()
+</script>

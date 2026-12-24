@@ -1,0 +1,2 @@
+:root { --bg: #f8fbfc; --side: #edf4f6; --sunk: #eef5f7; --accent: #1f7fa8; --solid: #123c4d; --line: rgba(16, 66, 88, .11); --line-2: rgba(16, 66, 88, .19); --hover: rgba(16, 66, 88, .06); --press: rgba(16, 66, 88, .11); }
+:root.dark { --bg: #0e1a20; --side: #132229; --card: #182a32; --sunk: #132229; --accent: #62c1e6; --accent-ink: #062330; --solid: #e4f2f7; --solid-ink: #0e1a20; --line: rgba(190, 230, 245, .1); --line-2: rgba(190, 230, 245, .18); --hover: rgba(190, 230, 245, .07); --press: rgba(190, 230, 245, .12); }
